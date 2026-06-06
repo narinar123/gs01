@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Comparateur IA logo</title>
+  <desc id="desc">Circular segmented logo with a black GH monogram.</desc>
+  <circle cx="256" cy="256" r="244" fill="#050505"/>
+  <g transform="rotate(-90 256 256)" fill="none" stroke-width="52" stroke-linecap="butt">
+    <circle cx="256" cy="256" r="220" stroke="#23b8ed" stroke-dasharray="278 1104" stroke-dashoffset="0"/>
+    <circle cx="256" cy="256" r="220" stroke="#16c98b" stroke-dasharray="276 1106" stroke-dashoffset="-278"/>
+    <circle cx="256" cy="256" r="220" stroke="#9350f4" stroke-dasharray="276 1106" stroke-dashoffset="-554"/>
+    <circle cx="256" cy="256" r="220" stroke="#ff4b1f" stroke-dasharray="224 1158" stroke-dashoffset="-830"/>
+    <circle cx="256" cy="256" r="220" stroke="#ff6d63" stroke-dasharray="330 1052" stroke-dashoffset="-1054"/>
+  </g>
+  <circle cx="256" cy="256" r="166" fill="#fff"/>
+  <path fill="#050505" d="M246 102v106h-40v-56c-49 21-83 70-83 127 0 56 34 104 82 126v-90h-76v-40h117v178c-94-6-168-82-168-174 0-93 74-171 168-177Z"/>
+  <path fill="#050505" d="M267 102h40v143h128c5 17 7 33 7 51 0 85-60 156-140 172v-40c42-11 76-43 91-84h-86v124h-40V286h133v-1h-133V102Z"/>
+</svg>
